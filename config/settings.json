@@ -1,0 +1,9 @@
+{
+  "ssh": {
+    "default_user": "tu_usuario",
+    "default_port": 22,
+    "use_sudo": true,
+    "timeout": 30,
+    "key_file": ""
+  }
+}

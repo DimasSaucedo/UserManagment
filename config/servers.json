@@ -1,0 +1,15 @@
+{
+  "servers": [
+    {
+      "host": "10.10.0.1",
+      "description": "Servidor Linux producción 01",
+      "os": "linux",
+      "port": 22,
+      "group": "prod-linux",
+      "auth": "password"
+    }
+  ],
+  "groups": {
+    "prod-linux": ["10.10.0.1"]
+  }
+}

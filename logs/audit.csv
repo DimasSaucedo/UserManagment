@@ -1,0 +1,29 @@
+FECHA,HORA,EJECUTOR,EQUIPO_ORIGEN,SERVIDOR_DESTINO,ACCION,USUARIO_OBJETIVO,RESULTADO
+2026-03-21,14:48:47,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas-prueba,Usuario 'dimas-prueba' no existe en este servidor.
+2026-03-21,14:49:57,DimasW,Dimas,10.10.0.1,CREACION_USUARIO,dimas-prueba,"Usuario 'dimas-prueba' (final) creado. Grupos: prueba1. Política: expira en 30 días, debe cambiar contraseña en primer login."
+2026-03-21,14:52:43,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas-prueba,"────────────────────────────────────────────────────   Usuario : dimas-prueba   ID info : uid=1001(dimas-prueba) gid=1001(dimas-prueba) groups=1001(dimas-prueba),1002(prueba1)   Estado  : ✓ Activo"
+2026-03-21,14:54:59,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas-prueba,"────────────────────────────────────────────────────   Usuario : dimas-prueba   ID info : uid=1001(dimas-prueba) gid=1001(dimas-prueba) groups=1001(dimas-prueba),1002(prueba1)   Estado  : ✓ Activo"
+2026-03-21,14:55:44,DimasW,Dimas,10.10.0.1,AGREGAR_GRUPOS,dimas-prueba,Usuario 'dimas-prueba' agregado a: prueba1
+2026-03-21,14:56:40,DimasW,Dimas,10.10.0.1,QUITAR_GRUPOS,dimas-prueba,Usuario 'dimas-prueba' removido de: prueba1
+2026-03-21,14:57:01,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas-prueba,────────────────────────────────────────────────────   Usuario : dimas-prueba   ID info : uid=1001(dimas-prueba) gid=1001(dimas-prueba) groups=1001(dimas-prueba)   Estado  : ✓ Activo   Last passwor
+2026-03-21,14:58:17,DimasW,Dimas,10.10.0.1,CREACION_USUARIO,serv-1,"Usuario 'serv-1' (servicio) creado. Grupos: prueba1,prueba2. Política: no expira, no puede cambiar contraseña."
+2026-03-21,15:00:14,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas-prueba,────────────────────────────────────────────────────   Usuario : dimas-prueba   ID info : uid=1001(dimas-prueba) gid=1001(dimas-prueba) groups=1001(dimas-prueba)   Estado  : ✓ Activo   Last passwor
+2026-03-21,15:00:25,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv-1,"────────────────────────────────────────────────────   Usuario : serv-1   ID info : uid=1002(serv-1) gid=1005(serv-1) groups=1005(serv-1),1002(prueba1),1003(prueba2)   Estado  : ✓ Activo   Last pas"
+2026-03-21,21:45:07,DimasW,Dimas,10.10.0.1,CREACION_USUARIO,dimas2,"Usuario 'dimas2' (final) creado. Grupos: prueba1,prueba2. Política: expira en 30 días, debe cambiar contraseña en primer login."
+2026-03-21,21:55:06,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas2,"────────────────────────────────────────────────────   Usuario : dimas2   ID info : uid=1001(dimas2) gid=1001(dimas2) groups=1001(dimas2),1002(prueba1),1003(prueba2)   Estado  : ✓ Activo   Last pas"
+2026-03-21,21:55:39,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,dimas2,"Contraseña de 'dimas2' cambiada (final), política re-aplicada y usuario desbloqueado."
+2026-03-21,21:57:11,DimasW,Dimas,10.10.0.1,CREACION_USUARIO,serv1,"Usuario 'serv1' (servicio) creado. Grupos: prueba3,prueba1. Política: no expira, no puede cambiar contraseña."
+2026-03-21,21:57:59,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (final), política re-aplicada y usuario desbloqueado."
+2026-03-21,21:59:17,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,dimas2,"────────────────────────────────────────────────────   Usuario : dimas2   ID info : uid=1001(dimas2) gid=1001(dimas2) groups=1001(dimas2),1002(prueba1),1003(prueba2)   Estado  : ✓ Activo   Last pas"
+2026-03-21,22:00:19,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,"────────────────────────────────────────────────────   Usuario : serv1   ID info : uid=1002(serv1) gid=1005(serv1) groups=1005(serv1),1002(prueba1),1004(prueba3)   Estado  : ✓ Activo   Last passwor"
+2026-03-21,22:08:36,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (final), política re-aplicada y usuario desbloqueado."
+2026-03-21,22:11:27,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (final), política re-aplicada y usuario desbloqueado."
+2026-03-21,22:13:54,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (final), política re-aplicada y usuario desbloqueado."
+2026-03-21,22:15:06,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,"────────────────────────────────────────────────────   Usuario : serv1   ID info : uid=1002(serv1) gid=1005(serv1) groups=1005(serv1),1002(prueba1),1004(prueba3)   Estado  : ✓ Activo   Last passwor"
+2026-03-21,22:18:01,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (servicio), política re-aplicada y usuario desbloqueado."
+2026-03-21,22:18:35,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,"────────────────────────────────────────────────────   Usuario : serv1   ID info : uid=1002(serv1) gid=1005(serv1) groups=1005(serv1),1002(prueba1),1004(prueba3)   Estado  : ✓ Activo   Last passwor"
+2026-03-21,22:19:29,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,Usuario 'serv1' no existe en este servidor.
+2026-03-21,22:20:02,DimasW,Dimas,10.10.0.1,CREACION_USUARIO,serv1,"Usuario 'serv1' (servicio) creado. Grupos: prueba1. Política: no expira, no puede cambiar contraseña."
+2026-03-21,22:20:41,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,"────────────────────────────────────────────────────   Usuario : serv1   ID info : uid=1002(serv1) gid=1005(serv1) groups=1005(serv1),1002(prueba1)   Estado  : ✓ Activo   Last password change					:"
+2026-03-21,22:21:10,DimasW,Dimas,10.10.0.1,CAMBIO_PASSWD,serv1,"Contraseña de 'serv1' cambiada (servicio), política re-aplicada y usuario desbloqueado."
+2026-03-21,22:21:32,DimasW,Dimas,10.10.0.1,CONSULTA_ESTADO,serv1,"────────────────────────────────────────────────────   Usuario : serv1   ID info : uid=1002(serv1) gid=1005(serv1) groups=1005(serv1),1002(prueba1)   Estado  : ✓ Activo   Last password change					:"
